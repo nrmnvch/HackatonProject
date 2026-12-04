@@ -1,0 +1,8 @@
+{
+  "currency": "KZT",
+  "products": [
+    { "sku": "N1", "name": "Notebook", "physicalStock": 5, "priceKzt": 1200, "lowStockThreshold": 2 },
+    { "sku": "P1", "name": "Pen set", "physicalStock": 3, "priceKzt": 800, "lowStockThreshold": 1 },
+    { "sku": "F1", "name": "Folder", "physicalStock": 2, "priceKzt": 600, "lowStockThreshold": 1 }
+  ]
+}
